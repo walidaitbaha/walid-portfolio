@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from 'next/dynamic'
 import { navItems } from "@/data";
 
 import Hero from "@/components/Hero";
@@ -26,4 +27,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default dynamic(() => Promise.resolve(Home), { ssr: false })
