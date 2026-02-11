@@ -1,7 +1,7 @@
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
-  { name: "Experience", link: "#experience" }, // Bedelna Testimonials b Experience hit nta etudiant
+  { name: "Experience", link: "#experience" }, 
   { name: "Contact", link: "#contact" },
 ];
 
@@ -73,7 +73,7 @@ export const projects = [
     id: 1,
     title: "Smart Inventory Management System",
     des: "A full-stack solution for tracking stock, managing suppliers, and generating PDF invoices using Laravel & React.",
-    img: "/p1.svg", // Men be3d ghadi t-bedel had tswira b screenshot dyal khedmtk
+    img: "/p1.svg", 
     iconLists: ["/re.svg", "/tail.svg", "/lar.svg", "/mysql.svg"],
     link: "https://github.com/walidaitbaha/Gestion-Project",
   },
@@ -87,10 +87,10 @@ export const projects = [
   },
 ];
 
-// Hiyedna l-testimonials hit kibanou "Fake" ila maktich khadem m3a nass kbar
+
 export const testimonials = []; 
 
-export const companies = []; // T9der t-khalliha khawya hta t-khdem m3a agences
+export const companies = []; 
 
 export const workExperience = [
   {

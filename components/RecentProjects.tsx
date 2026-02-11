@@ -6,7 +6,7 @@ import { PinContainer } from "./ui/Pin";
 
 const RecentProjects = () => {
   return (
-    /** Zidna l-id hna bach l-Smooth Scroll y-3ref fin y-hbet */
+
     <div className="py-20" id="projects">
       <h1 className="heading">
         A small selection of{" "}
@@ -18,10 +18,7 @@ const RecentProjects = () => {
             className="lg:min-h-[32.5rem] h-[25rem] flex items-center justify-center sm:w-96 w-[80vw]"
             key={item.id}
           >
-            {/** * PinContainer kiy-htaj title o href. 
-             * Title: l-ktaba li kat-ban mli kat-hover-i.
-             * Href: l-link fin kiy-dik mli kat-cliqui 3la l-card.
-             */}
+  
             <PinContainer
               title={item.link}
               href={item.link}

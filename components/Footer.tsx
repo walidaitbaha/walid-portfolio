@@ -34,7 +34,7 @@ const Footer = () => {
 
         <div className="flex items-center md:gap-3 gap-6">
           {socialMedia.map((info) => (
-            /* Zidna had l-tag <a> bach l-icon twelli t-cliqua */
+        
             <a
               key={info.id}
               href={info.link}
